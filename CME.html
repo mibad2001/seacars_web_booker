@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+        }
+
+        .container {
+            width: 60%;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            color: #333;
+            margin: 0;
+        }
+
+        .service-detail {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            text-align: center;
+            background-color: #fff;
+            padding: 30px;
+            border: 1px solid rgb(7, 168, 248);
+            /* Light red border */
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            margin-bottom: 40px;
+        }
+
+        .service-image {
+            width: 350px;
+            /* Smaller image size */
+            /* height: auto;
+            margin-bottom: 20px; */
+        }
+
+        .service-description h2 {
+            font-size: 1.8em;
+            color: #011579;
+            /* Light red color */
+            margin-bottom: 10px;
+        }
+
+        .service-description p {
+            font-size: 1.1em;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .back-button {
+            display: inline-block;
+            margin-top: 10px;
+            margin-left: 300px;
+            padding: 10px 20px;
+            background-color: rgb(7, 168, 248);
+            /* Light red */
+            color: #fff;
+            text-decoration: none;
+            border-radius: 5px;
+            font-size: 1.1em;
+            transition: background-color 0.3s ease;
+        }
+
+        .back-button:hover {
+            background-color: #ccc;
+            /* Darker red on hover */
+        }
+        /* Responsive styles */
+        @media (max-width: 992px){
+            .back-button{
+                margin-left: 250px;
+            }
+        }
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+                padding: 15px;
+            }
+
+            h1 {
+                font-size: 2em;
+            }
+
+            .service-detail {
+                padding: 20px;
+                margin-bottom: 30px;
+            }
+
+            .service-image {
+                width: 120px;
+            }
+
+            .service-description h2 {
+                font-size: 1.5em;
+            }
+
+            .service-description p {
+                font-size: 1em;
+            }
+
+            /* .back-button {
+                font-size: 1em;
+                margin-left: 210px;
+            } */
+            .back-button {
+                font-size: 1em;
+                padding: 8px 16px;
+                margin: 20px auto 10;
+                margin-left: 260px;
+            }
+        }
+
+        @media (max-width: 576px) {
+            header h1{
+                font-size: 40px;
+            }
+            .container {
+                width: 90%;
+            }
+
+            h1 {
+                font-size: 1.8em;
+            }
+
+            .service-detail {
+                padding: 15px;
+                margin-bottom: 25px;
+            }
+
+            .service-image {
+                width: 100px;
+            }
+
+            .service-description h2 {
+                font-size: 1.6em;
+            }
+
+            .service-description p {
+                font-size: 1.3em;
+            }
+
+            .back-button {
+                font-size: 1.5em;
+                /* padding: 3px 3px 3px 3px; */
+                margin: 20px auto 0;
+                margin-left: 30px;
+                margin-right: 30px;
+                display: block;
+                text-align: center;
+            }
+            /* .back-button {
+        font-size: 0.9em;
+        padding: 8px 16px;
+        margin-top: 20px;
+        margin-left: 190px;
+    } */
+        }
+    </style>
+
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Corporate Meetings & Events</h1>
+        </header>
+        <section class="service-detail">
+            <img src="images/CME.png" alt="" class="service-image">
+            <div class="service-description">
+                <p> SeaCarz specialises in minicab service 24 hours a day, 7 days a week to and from all London Airports. We monitor flight arrivals times, giving you peace of mind that our driver will be waiting for you with your name-sign at the right time.</p>
+            </div>
+        </section>
+        <a href="index.html#services" class="back-button">Back to Services</a>
+    </div>
+</body>
+
+</html>
