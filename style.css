@@ -37,6 +37,10 @@ body {
 /* ==========================================
    TOP BAR
    ========================================== */
+.header {
+    justify-content: flex-start;
+    gap: 10px;
+}
 
 .top-bar {
     position: fixed;
@@ -46,7 +50,7 @@ body {
     height: 40px;
     display: flex;
     justify-content: space-between;
-    align-items: center;
+    align-items: start;
     background-color: #ccc;
     color: black;
     padding: 0 20px;
@@ -152,6 +156,7 @@ body {
 
 .header .navbar {
     display: flex;
+     margin-left: auto;
 }
 
 .header .navbar ul {

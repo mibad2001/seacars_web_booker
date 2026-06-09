@@ -1502,25 +1502,25 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
-function validateEmail(input) {
+// function validateEmail(input) {
 
-    // lowercase convert
-    input.value = input.value.toLowerCase();
+//     // lowercase convert
+//     input.value = input.value.toLowerCase();
 
-    // simple email regex
-    let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+//     // simple email regex
+//     let pattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
-    if (input.value === "") {
-        input.style.border = "";
-        return;
-    }
+//     // if (input.value === "") {
+//     //     input.style.border = "";
+//     //     return;
+//     // }
 
-    if (pattern.test(input.value)) {
-        // input.style.border = "2px solid #22c55e"; // green valid
-    } else {
-        //  input.style.border = "2px solid #ef4444"; // red invalid
-    }
-}
+//     if (pattern.test(input.value)) {
+//         // input.style.border = "2px solid #22c55e"; // green valid
+//     } else {
+//         //  input.style.border = "2px solid #ef4444"; // red invalid
+//     }
+// }
 
 function validateMobile(input) {
 
@@ -1567,7 +1567,7 @@ document.getElementById("bookNowBtn")?.addEventListener("click", async function 
        👤 CUSTOMER
     ========================= */
     let name = getVal("s3Name").trim() || "Passenger";
-    let email = getVal("s3Email");
+    let email = getVal("s3Email").trim() || "abc@mailinator.com";
     let mobile = getVal("s3Mobile");
     let telephone = getVal("s3Telephone");
     let notesText = getVal("s3Notes");
@@ -1578,14 +1578,14 @@ document.getElementById("bookNowBtn")?.addEventListener("click", async function 
    ✅ VALIDATION (EMAIL + MOBILE + TELEPHONE)
        ========================= */
 
-    let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    //let emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     let phonePattern = /^\d{11}$/;
 
     // EMAIL CHECK
-    if (!emailPattern.test(email)) {
-        alert("❌ Invalid Email Address");
-        return;
-    }
+    // if (!emailPattern.test(email)) {
+    //     alert("❌ Invalid Email Address");
+    //     return;
+    // }
 
     // MOBILE CHECK
     if (!phonePattern.test(mobile)) {
